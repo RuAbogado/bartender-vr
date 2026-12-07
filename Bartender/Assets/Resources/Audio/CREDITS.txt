@@ -1,0 +1,3 @@
+Sound effects: Kenney (kenney.nl, CC0) and OpenGameArt CC0 packs ('75 CC0 breaking / falling / hit SFX', '6 Short Water Splashes').
+Music.mp3: provided by the team (not redistributed; do not publish it without the rights).
+Win / Lose / Vomit / Alert sounds are generated in code (BartenderAudio.cs) unless a file with the same name is added here.
