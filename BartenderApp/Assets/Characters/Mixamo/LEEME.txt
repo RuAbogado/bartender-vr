@@ -1,0 +1,19 @@
+PERSONAJES DE MIXAMO PARA LOS CLIENTES
+======================================
+
+1. Entra a https://www.mixamo.com e inicia sesion con una cuenta Adobe (es gratis).
+2. Pestana "Characters": elige un personaje (los de ropa casual se ven mejor: por ejemplo
+   "Pete", "Remy", "Louise", "Megan", "Malcolm", "Jasper"). Baja entre 6 y 8 distintos,
+   mezclando hombres y mujeres.
+3. Para cada uno pulsa "Download" y elige:
+        Format:  FBX Binary (.fbx)
+        Pose:    T-pose
+   (No hace falta ninguna animacion: el juego ya trae las suyas.)
+4. Copia los archivos .fbx dentro de ESTA carpeta (Assets/Characters/Mixamo).
+5. En Unity: menu  Bartender > Preparar personajes de Mixamo   (o dime y lo corro yo).
+
+El juego usa automaticamente estos personajes para los clientes y los de ambiente.
+Si la carpeta esta vacia usa el maniqui de MoCapCentral.
+
+Nota de licencia: los personajes de Mixamo se pueden usar gratis en proyectos propios
+(incluidos los de escuela), pero no se pueden redistribuir sueltos.

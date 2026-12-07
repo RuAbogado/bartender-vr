@@ -1,0 +1,1 @@
+Fonts: Lilita One (SIL OFL 1.1) and Ubuntu (Ubuntu Font Licence 1.0), from github.com/google/fonts.
