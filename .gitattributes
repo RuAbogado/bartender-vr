@@ -1,0 +1,9 @@
+# Unity: los assets serializados son texto (YAML); se fusionan sin convertir finales de línea
+*.unity   text eol=lf merge=unityyamlmerge
+*.prefab  text eol=lf merge=unityyamlmerge
+*.asset   text eol=lf merge=unityyamlmerge
+*.mat     text eol=lf
+*.meta    text eol=lf
+*.controller text eol=lf
+*.anim    text eol=lf
+*.cs      text eol=lf diff=csharp
